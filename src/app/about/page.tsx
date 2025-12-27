@@ -152,7 +152,7 @@ export default function page() {
       {/* meet the comunity changing lives */}
 
       <div className=" max-w-screen-lg px-3 mx-auto w-full">
-        <h1 className=" text-center my-4  md:my-10 h1 font-semibold leading-[60px] md:text-[55px]">
+        <h1 className=" text-center my-4  md:my-10 h1 font-semibold md:leading-[60px] md:text-[55px]">
           {" "}
           Meet the Community Changing Lives
         </h1>
