@@ -24,7 +24,7 @@ export default function Navbar() {
         <div className=" items-center flex gap-1">
           <Logosvg className="  w-20 h-12" />
           <Link
-            href={"/#"}
+            href={"/"}
             className="   whitespace-nowrap upppercase  font-semibold md:p h6"
           >
             RAH <span className=" text-red-600 ">VISION</span> <br /> MINISTRIES
