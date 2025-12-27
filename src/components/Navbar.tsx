@@ -32,6 +32,30 @@ export default function Navbar() {
         </div>
       </div>
 
+      <div className=" hidden items-center justify-center md:flex  flex-1 space-x-5">
+        <Link
+          href={"#"}
+          className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
+        >
+          {" "}
+          ABOUT
+        </Link>
+        <Link
+          href={"#"}
+          className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
+        >
+          {" "}
+          TAKE ACTION
+        </Link>
+        <Link
+          href={"#"}
+          className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
+        >
+          {" "}
+          FINANCIAL REPORTs
+        </Link>
+      </div>
+
       <div className=" ml-auto items-center flex">
         <div className=" hidden md:block px-4 border-r border-slate-950">
           <Button className="" variant={"ghost"}>
@@ -62,7 +86,7 @@ export default function Navbar() {
         }
         className=" bg-white p-5 pb-10 flex flex-col z-30  w-full absolute top-full left-0 "
       >
-        <div className=" flex py-3 border-b ">
+        <Link href={"#"} className=" flex py-3 border-b ">
           <div className="flex-1">
             <p className="  p2 uppercase "> TAKE ACTION </p>
           </div>
@@ -70,9 +94,9 @@ export default function Navbar() {
           <div className="p-1 border rounded-full">
             <Plus />
           </div>
-        </div>
+        </Link>
 
-        <div className=" flex py-3 border-b ">
+        <Link href={"#"} className=" flex py-3 border-b ">
           <div className="flex-1">
             <p className="  p2 uppercase "> ABOUT US </p>
           </div>
@@ -80,7 +104,7 @@ export default function Navbar() {
           <div className="border p-1 rounded-full">
             <Plus />
           </div>
-        </div>
+        </Link>
         <Link href={"#"} className=" flex py-3 border-b ">
           <div className="flex-1">
             <p className="  p2 uppercase "> FINANCIAL REPORT </p>

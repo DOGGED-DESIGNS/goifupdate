@@ -6,32 +6,14 @@ import { Facebook, Instagram, Twitter } from "./svgs";
 export default function Footer() {
   return (
     <div className="  px-3 py-10 bg-white flex-col flex">
-      <div className=" max-w-screen-lg w-full items-center  grid gap-10  grid-cols-2 md:grid-cols-3  mx-auto">
+      <div className=" max-w-screen-lg w-full items-start  grid gap-10  grid-cols-2 md:grid-cols-3  mx-auto">
         <div className=" ">
-          <h2 className=" p2 font-bold">Contact</h2>
-
-          <div className="  flex mt-2  flex-col space-y-2">
-            <Link href={"#"} className=" capitalize h6">
-              {" "}
-              home{" "}
-            </Link>
-            <Link href={"#"} className=" capitalize h6">
-              {" "}
-              home{" "}
-            </Link>
-            <Link href={"#"} className=" capitalize h6">
-              {" "}
-              home{" "}
-            </Link>
-          </div>
-        </div>
-        <div className=" ">
-          <h2 className=" p2 font-bold">Contact</h2>
+          <h2 className=" p2 font-medium">About Us</h2>
 
           <div className="  flex mt-2  flex-col space-y-2">
             <Link
               href={"#"}
-              className="font-light text-slate-600 capitalize h6"
+              className="font-light   text-foreground capitalize h6"
             >
               {" "}
               home{" "}
@@ -39,12 +21,25 @@ export default function Footer() {
           </div>
         </div>
         <div className=" ">
-          <h2 className=" p2 font-bold">Contact</h2>
+          <h2 className=" p2 font-medium">Take Action</h2>
 
           <div className="  flex mt-2  flex-col space-y-2">
             <Link
               href={"#"}
-              className=" text-slate-600 capitalize font-light h6"
+              className="font-light   text-foreground capitalize h6"
+            >
+              {" "}
+              home{" "}
+            </Link>
+          </div>
+        </div>
+        <div className=" ">
+          <h2 className=" p2 font-medium">Contact</h2>
+
+          <div className="  flex mt-2  flex-col space-y-2">
+            <Link
+              href={"#"}
+              className="font-light   text-foreground capitalize h6"
             >
               {" "}
               home{" "}

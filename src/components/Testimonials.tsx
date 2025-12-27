@@ -66,7 +66,7 @@ const mover: { name: string; img: React.ReactNode }[] = [
 export default function Testimonials() {
   return (
     <div className=" my-10 bg-BAccent py-20  ">
-      <h1 className="h1 text-center mx-auto text-white md:text-[55px] leading-[70px]  capitalize max-w-[30ch] ">
+      <h1 className="h1 text-center mx-auto text-white md:text-[55px] md:leading-[70px]  capitalize max-w-[30ch] ">
         {" "}
         Testimonies of People Rah visions has impacted
       </h1>
@@ -86,7 +86,7 @@ export default function Testimonials() {
             animate={{ x: ["0%", "-50%"] }}
             transition={{
               ease: "linear",
-              duration: 300,
+              duration: 100,
               repeat: Infinity,
             }}
           >

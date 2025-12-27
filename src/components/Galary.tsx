@@ -7,13 +7,21 @@ export default function Galary() {
     <div className=" flex flex-col  ">
       <div className="  py-20">
         <div className="  max-w-screen-lg mx-auto px-6">
-          <h1 className=" h1 text-center"> USP WRITEUP </h1>
+          <h1 className=" h1 text-center uppercase">
+            <span className=" after:h-2 inline-block after:w-full   after:contents-['']  after:bg-primary/70 relative after:absolute md:after:h-4 after:top-[85%] after:left-0 after:-z-10 after:-translate-y-full ">
+              {" "}
+              Homeless
+            </span>{" "}
+            Outreach Program{" "}
+          </h1>
           <p className=" font-light p2 mt-4 text-center">
             {" "}
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut
-            reiciendis consequatur similique porro perferendis libero quo iusto
-            itaque autem ullam nesciunt ex laboriosam, dolores quaerat
-            exercitationem. Ex eius itaque tenetur!
+            Through our outreach, we support seniors by reducing social
+            isolation and promoting wellness, while also providing educational
+            opportunities such as life skills, vocational training, and
+            reintegration support. We offer spiritual care through prayer,
+            mentorship, and the distribution of uplifting literature to restore
+            hope and dignity.
           </p>
         </div>
 
@@ -59,7 +67,7 @@ export default function Galary() {
             className=" border-primary  bg-transparent  mx-auto "
           >
             {" "}
-            LOAD MORE
+            HEAR MORE IMPACT STORIES
           </Button>
         </div>
       </div>
