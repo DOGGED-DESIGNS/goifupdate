@@ -26,7 +26,7 @@ export default function Hero() {
         <div className=" mx-auto max-w-[40ch] flex flex-col">
           <h1 className=" mx-auto   text-white text-center h1 ">
             {" "}
-            Uplifting the Vulnerable, Sharing Hope Across Canada{" "}
+            Uplifting the Vulnerable, Sharing Hope Across Globe{" "}
           </h1>
           <p className=" mx-auto  p2 font-light mt-2 text-center  text-white">
             RAH Vision Ministries is dedicated to relieving poverty, reducing

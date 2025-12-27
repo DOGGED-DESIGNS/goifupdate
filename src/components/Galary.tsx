@@ -1,6 +1,7 @@
 import Image from "next/image";
 import React from "react";
 import { Button } from "./ui/button";
+import Link from "next/link";
 
 export default function Galary() {
   return (
@@ -10,18 +11,19 @@ export default function Galary() {
           <h1 className=" h1 text-center uppercase">
             <span className=" after:h-2 inline-block after:w-full   after:contents-['']  after:bg-primary/70 relative after:absolute md:after:h-4 after:top-[85%] after:left-0 after:-z-10 after:-translate-y-full ">
               {" "}
-              Homeless
+              Low-Income family
             </span>{" "}
             Outreach Program{" "}
           </h1>
           <p className=" font-light p2 mt-4 text-center">
             {" "}
-            Through our outreach, we support seniors by reducing social
-            isolation and promoting wellness, while also providing educational
-            opportunities such as life skills, vocational training, and
-            reintegration support. We offer spiritual care through prayer,
-            mentorship, and the distribution of uplifting literature to restore
-            hope and dignity.
+            Our ourreach program supports low-income families by providing
+            essential resources, educational opportunities, and wellness
+            initiatives. we help families access life skills training,
+            vocational programs, and guidance for financial stability and
+            personal growth. Through mentorship, spiritual care and uplifting
+            materials, we aim to restore hope, strengthen family bonds, and
+            empower communities to thrive.
           </p>
         </div>
 
@@ -61,15 +63,15 @@ export default function Galary() {
           </div>
         </div>
         {/* this is the load more section */}
-        <div className=" mt-10 flex">
+        <Link href={"/takeaction"} className=" mt-10 flex">
           <Button
             variant={"outline"}
-            className=" border-primary  bg-transparent  mx-auto "
+            className=" border-primary font-semibold  bg-transparent  mx-auto "
           >
             {" "}
-            HEAR MORE IMPACT STORIES
+            SEE MORE IMPACT STORIES
           </Button>
-        </div>
+        </Link>
       </div>
     </div>
   );

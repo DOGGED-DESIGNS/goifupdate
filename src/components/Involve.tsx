@@ -25,7 +25,7 @@ export default function Involve() {
       <div className=" ">
         <div className=" relative w-full aspect-square ">
           <Image
-            src={"/Donateimg.jpg"}
+            src={"/donateimg.jpg"}
             alt="mover"
             fill
             className="w-full h-full object-cover object-top"

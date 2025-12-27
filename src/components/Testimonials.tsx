@@ -15,51 +15,26 @@ import {
   Urban,
 } from "./svgs";
 
-const mover: { name: string; img: React.ReactNode }[] = [
+const mover: { name: string; img: string }[] = [
   {
-    name: "building drawings",
-    img: <Drawing className=" w-20 h-20 fill-current text-primary" />,
+    name: "Tenneh Garlimah Community Volunteer",
+    img: "RAH Vision Ministries has truly changed lives on the streets of Saskatoon. Their outreach goes beyond food and supplies — they bring dignity, compassion, and real hope to people who feel forgotten.",
   },
   {
-    name: "Import of modern building materials",
-    img: <Import className=" w-20 h-20 fill-current text-primary" />,
+    name: "Sarah Johnson, Resident of Saskatoon",
+    img: "Seeing the team out on cold nights, handing out care kits with essentials and a friendly smile, reminds me what true community support looks like. I’m grateful for the love and encouragement they give to our unhoused neighbours.",
   },
   {
-    name: "Export of modern building materials",
-    img: <Export className=" w-20 h-20 fill-current text-primary" />,
+    name: "Aaron W., Outreach Participant",
+    img: "When I first met RAH Vision Ministries, I was struggling with homelessness. Their support didn’t just provide food and clothing — they helped me believe there was a future worth fighting for",
   },
   {
-    name: "building construction",
-    img: <Construct className=" w-20 h-20 fill-current text-primary" />,
+    name: "Derek, Entrepreneur",
+    img: "As a local business owner, I’ve seen firsthand how RAH Vision Ministries brings people together. Their events and outreach efforts strengthen our community and remind everyone that every person matters.",
   },
   {
-    name: "estate developer",
-    img: <Estate className=" w-20 h-20 fill-current text-primary" />,
-  },
-
-  {
-    name: "Land and geological survery",
-    img: <Survey className=" w-20 h-20 fill-current text-primary" />,
-  },
-  {
-    name: "Urban and Regional planning",
-    img: <Urban className=" w-20 h-20 fill-current text-primary" />,
-  },
-  {
-    name: "boreholes drilling and installation",
-    img: <Borehole className=" w-20 h-20 fill-current text-primary" />,
-  },
-  {
-    name: "sales of all kind of building materials",
-    img: <Sales className=" w-20 h-20 fill-current text-primary" />,
-  },
-  {
-    name: "piggery and agro",
-    img: <Piggery className=" w-20 h-20 fill-current text-primary" />,
-  },
-  {
-    name: "bar and restaurants",
-    img: <Bar className=" w-20 h-20 fill-current text-primary" />,
+    name: "RAquile, Supporter",
+    img: "The care, respect, and dignity RAH Vision Ministries offers the most vulnerable in Saskatoon is inspiring. They are a true beacon of hope in our city.",
   },
 ];
 
@@ -95,14 +70,9 @@ export default function Testimonials() {
                 key={index}
                 className=" bg-white w-60 p-4   justify-center items-center flex flex-col  gap-2  "
               >
-                <h1 className=" h6 text-center font-light">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Fugiat odit doloribus, laborum quisquam non repellendus
-                  adipisci repudiandae rerum totam tempora vero voluptatibus
-                  sint asperiores officiis. Sunt quidem et officia illo.
-                </h1>
+                <h1 className=" h6 text-center font-light">{info.img}</h1>
                 <p className=" uppercase   max-w-[14ch] text-center mt-5 break-words h6 m-0 ">
-                  ABOKI NAME
+                  {info.name}
                 </p>
               </div>
             ))}

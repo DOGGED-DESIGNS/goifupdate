@@ -64,14 +64,7 @@ export default function Footer() {
         </Link>
       </div>
       <div className=" max-w-screen-lg w-full mx-auto">
-        <p className=" font-light text-justify text-slate-500 h6 ">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. In nemo
-          laudantium pariatur. Ab nobis sapiente enim vero suscipit incidunt,
-          officiis, nesciunt dignissimos cumque voluptatum odit animi beatae ut
-          labore officia laborum modi non. Quasi, reiciendis laudantium iure
-          consequuntur repudiandae quaerat provident dignissimos, eius pariatur
-          quos corrupti asperiores impedit minus nihil?
-        </p>
+        <p className=" font-light text-justify text-slate-500 h6 "></p>
       </div>
     </div>
   );

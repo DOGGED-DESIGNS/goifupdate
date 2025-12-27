@@ -24,7 +24,7 @@ export default function page() {
       {/* <Give /> */}
       <Testimonials />
       <Bankdetails />
-      <Footer />
+      {/* <Footer /> */}
     </MaxWrapper>
   );
 }

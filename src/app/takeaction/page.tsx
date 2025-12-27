@@ -30,15 +30,13 @@ export default function page() {
             </div>
 
             <h1 className=" h2 font-semibold text-center my-2 uppercase">
-              We Give 100 percent
+              We prove it
             </h1>
 
             <p className=" text-center mt-2">
-              {" "}
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga
-              eligendi consequatur officiis ducimus saepe repellat quas expedita
-              in distinctio assumenda dolore eius, iusto, voluptatem, quae id
-              fugit. Ut, fugiat quia.{" "}
+              We show exactly how your donations are used through transparent
+              reporting and real-world impact. Every result you see reflects
+              lives changed and communities strengthened.
             </p>
           </div>
         </div>
