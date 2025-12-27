@@ -25,7 +25,7 @@ export default function Navbar() {
           <Logosvg className="  w-20 h-12" />
           <Link
             href={"/#"}
-            className="   whitespace-nowrap upppercase  font-semibold p"
+            className="   whitespace-nowrap upppercase  font-semibold md:p h6"
           >
             RAH <span className=" text-red-600 ">VISION</span> <br /> MINISTRIES
           </Link>
@@ -33,8 +33,11 @@ export default function Navbar() {
       </div>
 
       <div className=" ml-auto items-center flex">
-        <div className=" px-4 border-r border-slate-950">
-          <Button variant={"ghost"}> SIGIN </Button>
+        <div className=" hidden md:block px-4 border-r border-slate-950">
+          <Button className="" variant={"ghost"}>
+            {" "}
+            SIGIN{" "}
+          </Button>
         </div>
         <div className=" px-4">
           <Button>
