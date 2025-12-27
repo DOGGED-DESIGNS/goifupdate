@@ -8,7 +8,7 @@ import { motion } from "motion/react";
 export default function Navbar() {
   const [toggle, setToggle] = useState(false);
   return (
-    <nav className=" relative w-full z-30 px-6 border flex  py-4  bg-white">
+    <nav className=" relative w-full z-30 md:px-6 px-2 border flex  py-4  bg-white">
       <div className=" items-center flex gap-2">
         {toggle ? (
           <X
