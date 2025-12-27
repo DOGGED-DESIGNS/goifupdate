@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import React from "react";
-import { Facebook, Instagram, Twitter } from "./svgs";
+import { Facebook, Help, Instagram, Office, Phone, Twitter } from "./svgs";
 
 export default function Footer() {
   return (
@@ -64,7 +64,47 @@ export default function Footer() {
         </Link>
       </div>
       <div className=" max-w-screen-lg w-full mx-auto">
-        <p className=" font-light text-justify text-slate-500 h6 "></p>
+        <div className=" grid grid-cols-1 gap-10 md:grid-cols-3">
+          <div>
+            <div className="flex ">
+              <div className=" mx-auto  ">
+                <Help />
+              </div>
+            </div>
+
+            <p className=" h2 text-center font-bold mt-4">Contact</p>
+
+            <div>
+              <p className=" h6 font-light text-center">TEL: +232 223 2343</p>
+            </div>
+          </div>
+          <div>
+            <div className="flex ">
+              <div className=" mx-auto  ">
+                <Phone />
+              </div>
+            </div>
+
+            <p className=" h2 text-center font-bold mt-4">Contact</p>
+
+            <div>
+              <p className=" h6 font-light text-center">TEL: +232 223 2343</p>
+            </div>
+          </div>
+          <div>
+            <div className="flex ">
+              <div className=" mx-auto  ">
+                <Office />
+              </div>
+            </div>
+
+            <p className=" h2 text-center font-bold mt-4">Contact</p>
+
+            <div>
+              <p className=" h6 font-light text-center">TEL: +232 223 2343</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );

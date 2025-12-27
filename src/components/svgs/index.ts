@@ -32,4 +32,7 @@ export { default as Hundred } from "./hundered.svg";
 export { default as Prove } from "./Proff.svg";
 export { default as Give } from "./Give.svg";
 export { default as Bank } from "./Bank.svg";
+export { default as Phone } from "./phone.svg";
+export { default as Office } from "./office.svg";
+export { default as Help } from "./help.svg";
 export { default as Wire } from "./Wire.svg";

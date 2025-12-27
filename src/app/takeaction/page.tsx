@@ -14,11 +14,11 @@ export default function page() {
       <div className=" px-3 max-w-screen-lg  mx-auto w-full my-10">
         <h1 className=" text-center h1">You Have Our Word and More</h1>
         <p className=" p2 mt-3 text-center">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis
-          dignissimos architecto libero vel quibusdam nulla ex quae illum fuga
-          deserunt aspernatur earum vitae facilis voluptatum officia ut iure
-          cupiditate, iste tenetur minima eaque! Vero, maiores? Vel veritatis
-          corporis exercitationem magni!
+          You can trust that we handle every donation with transparency and
+          accountability. We clearly show how funds are used and the impact they
+          create. Our processes are built on integrity, not assumptions or
+          hidden practices. We remain committed to earning your trust through
+          consistent, responsible action.
         </p>
       </div>
 
