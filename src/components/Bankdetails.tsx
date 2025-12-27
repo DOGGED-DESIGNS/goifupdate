@@ -36,8 +36,8 @@ export function Bankdetails() {
       </h1>
       {/* modal for details */}
 
-      <ScrollArea className=" md:w-[1000px]   w-full  items-center flex mx-auto rounded-md  whitespace-nowrap">
-        <div className="flex md:justify-center max-w-screen-lg mx-auto  space-x-10 p-4">
+      <ScrollArea className=" md:w-[1000px] border   w-screen  items-center flex mx-auto rounded-md  whitespace-nowrap">
+        <div className="flex md:justify-center max-w-screen-lg mx-auto  space-x-4 p-4">
           <figure className="shrink-0">
             <div className="group relative overflow-hidden rounded-md">
               <Image
