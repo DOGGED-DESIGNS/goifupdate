@@ -38,7 +38,7 @@ export default function Hero() {
           <div className=" bg-slate-100 border-b p-5">
             <p className="p2 uppercase text-center">
               {" "}
-              ENTER AND AMOUNT TO GIVE{" "}
+              ENTER AN AMOUNT TO GIVE{" "}
             </p>
           </div>
           <div className=" pb-4 px-6">

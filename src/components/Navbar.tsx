@@ -57,13 +57,13 @@ export default function Navbar() {
       </div>
 
       <div className=" ml-auto items-center flex">
-        <div className=" hidden md:block px-4 border-r border-slate-950">
+        <div className=" hidden md:block md:px-4 border-r border-slate-950">
           <Button className="" variant={"ghost"}>
             {" "}
             SIGIN{" "}
           </Button>
         </div>
-        <div className=" px-4">
+        <div className=" md:px-4">
           <Button>
             {" "}
             GIVE <Give className="fill-current  " />{" "}
