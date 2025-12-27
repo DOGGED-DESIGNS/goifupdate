@@ -30,13 +30,13 @@ export const works: Artwork[] = [
 
 export function Bankdetails() {
   return (
-    <div className=" ">
+    <div className="px-1 ">
       <h1 className="   mx-auto max-w-[20ch] h1 md:font-light  text-center my-11">
         More Ways to Give
       </h1>
       {/* modal for details */}
 
-      <ScrollArea className=" md:w-[1000px] border   w-[320px]  items-center flex mx-auto rounded-md  whitespace-nowrap">
+      <ScrollArea className=" md:w-[1000px]   w-full  items-center flex mx-auto rounded-md  whitespace-nowrap">
         <div className="flex md:justify-center max-w-screen-lg mx-auto  space-x-10 p-4">
           <figure className="shrink-0">
             <div className="group relative overflow-hidden rounded-md">
