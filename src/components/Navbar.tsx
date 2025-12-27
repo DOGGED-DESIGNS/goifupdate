@@ -1,0 +1,102 @@
+"use client";
+import React, { useState } from "react";
+import { Mail, MenuIcon, Plus, User, X } from "lucide-react";
+import { Button } from "./ui/button";
+import Link from "next/link";
+import { Give, Logosvg } from "./svgs";
+import { motion } from "motion/react";
+export default function Navbar() {
+  const [toggle, setToggle] = useState(false);
+  return (
+    <nav className=" relative w-full z-30 px-6 border flex  py-4  bg-white">
+      <div className=" items-center flex gap-2">
+        {toggle ? (
+          <X
+            onClick={() => setToggle(false)}
+            className="   cursor-pointer md:hidden"
+          />
+        ) : (
+          <MenuIcon
+            onClick={() => setToggle(true)}
+            className="   cursor-pointer md:hidden"
+          />
+        )}
+        <div className=" items-center flex gap-1">
+          <Logosvg className="  w-20 h-12" />
+          <Link
+            href={"/#"}
+            className="   whitespace-nowrap upppercase  font-semibold p"
+          >
+            RAH <span className=" text-red-600 ">VISION</span> <br /> MINISTRIES
+          </Link>
+        </div>
+      </div>
+
+      <div className=" ml-auto items-center flex">
+        <div className=" px-4 border-r border-slate-950">
+          <Button variant={"ghost"}> SIGIN </Button>
+        </div>
+        <div className=" px-4">
+          <Button>
+            {" "}
+            GIVE <Give className="fill-current  " />{" "}
+          </Button>
+        </div>
+      </div>
+
+      <motion.div
+        initial={{
+          x: "-105%",
+        }}
+        animate={
+          toggle
+            ? {
+                x: 0,
+              }
+            : {
+                x: "-105%",
+              }
+        }
+        className=" bg-white p-5 pb-10 flex flex-col z-30  w-full absolute top-full left-0 "
+      >
+        <div className=" flex py-3 border-b ">
+          <div className="flex-1">
+            <p className="  p2 uppercase "> TAKE ACTION </p>
+          </div>
+
+          <div className="p-1 border rounded-full">
+            <Plus />
+          </div>
+        </div>
+
+        <div className=" flex py-3 border-b ">
+          <div className="flex-1">
+            <p className="  p2 uppercase "> ABOUT US </p>
+          </div>
+
+          <div className="border p-1 rounded-full">
+            <Plus />
+          </div>
+        </div>
+        <Link href={"#"} className=" flex py-3 border-b ">
+          <div className="flex-1">
+            <p className="  p2 uppercase "> FINANCIAL REPORT </p>
+          </div>
+
+          <div className="border p-1 rounded-full">
+            <Plus />
+          </div>
+        </Link>
+        {/* this is the signin section */}
+        <div className=" flex flex-col space-y-6">
+          <Link href={"#"} className=" mt-10 h6 flex gap-2">
+            <User className="w-5 h-5" /> Sign in
+          </Link>
+          <Link href={"#"} className=" h6 flex gap-2">
+            <Mail className="w-5 h-5" /> Get our emails to stay in the know
+          </Link>
+        </div>
+      </motion.div>
+    </nav>
+  );
+}
