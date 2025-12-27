@@ -34,14 +34,14 @@ export default function Navbar() {
 
       <div className=" hidden items-center justify-center md:flex  flex-1 space-x-5">
         <Link
-          href={"#"}
+          href={"/about"}
           className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
         >
           {" "}
           ABOUT
         </Link>
         <Link
-          href={"#"}
+          href={"/takeaction"}
           className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
         >
           {" "}
@@ -86,7 +86,7 @@ export default function Navbar() {
         }
         className=" bg-white p-5 pb-10 flex flex-col z-30  w-full absolute top-full left-0 "
       >
-        <Link href={"#"} className=" flex py-3 border-b ">
+        <Link href={"/takeaction"} className=" flex py-3 border-b ">
           <div className="flex-1">
             <p className="  p2 uppercase "> TAKE ACTION </p>
           </div>
@@ -96,7 +96,7 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <Link href={"#"} className=" flex py-3 border-b ">
+        <Link href={"/about"} className=" flex py-3 border-b ">
           <div className="flex-1">
             <p className="  p2 uppercase "> ABOUT US </p>
           </div>
