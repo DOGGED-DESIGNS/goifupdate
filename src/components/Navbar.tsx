@@ -9,23 +9,27 @@ import { ContextProvider } from "@/contexts/context";
 export default function Navbar() {
   const [toggle, setToggle] = useState(false);
   const { setPrice, price } = useContext(ContextProvider);
+  const { nav, setNav } = useContext(ContextProvider);
   return (
     <nav className=" z-50  fixed w-full  md:px-6 px-2 border flex  py-4  bg-white">
       <div className=" items-center flex gap-2">
         {toggle ? (
           <X
-            onClick={() => setToggle(false)}
+            onClick={() => {
+              setNav(false);
+            }}
             className="   cursor-pointer md:hidden"
           />
         ) : (
           <MenuIcon
-            onClick={() => setToggle(true)}
+            onClick={() => setNav(true)}
             className="   cursor-pointer md:hidden"
           />
         )}
         <div className=" items-center flex gap-1">
           <Logosvg className="  w-20 h-12" />
           <Link
+            onClick={() => setNav(false)}
             href={"/"}
             className="   whitespace-nowrap upppercase  font-semibold md:p h6"
           >
@@ -36,6 +40,7 @@ export default function Navbar() {
 
       <div className=" hidden items-center justify-center md:flex  flex-1 space-x-5">
         <Link
+          onClick={() => setNav(false)}
           href={"/about"}
           className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
         >
@@ -43,6 +48,7 @@ export default function Navbar() {
           ABOUT
         </Link>
         <Link
+          onClick={() => setNav(false)}
           href={"/takeaction"}
           className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
         >
@@ -50,6 +56,7 @@ export default function Navbar() {
           TAKE ACTION
         </Link>
         <Link
+          onClick={() => setNav(false)}
           href={"#"}
           className=" after:contents-[''] after:absolute relative after:h-px after:duration-300 after:transition-all after:ease-in-out hover:after:bg-primary after:top-full after:left-0 after:w-full p2 uppercase"
         >
@@ -78,7 +85,7 @@ export default function Navbar() {
           x: "-105%",
         }}
         animate={
-          toggle
+          nav
             ? {
                 x: 0,
               }
@@ -88,7 +95,11 @@ export default function Navbar() {
         }
         className=" bg-white p-5 pb-10 flex flex-col z-30  w-full absolute top-full left-0 "
       >
-        <Link href={"/takeaction"} className=" flex py-3 border-b ">
+        <Link
+          href={"/takeaction"}
+          onClick={() => setNav(false)}
+          className=" flex py-3 border-b "
+        >
           <div className="flex-1">
             <p className="  p2 uppercase "> TAKE ACTION </p>
           </div>
@@ -98,7 +109,11 @@ export default function Navbar() {
           </div>
         </Link>
 
-        <Link href={"/about"} className=" flex py-3 border-b ">
+        <Link
+          href={"/about"}
+          onClick={() => setNav(false)}
+          className=" flex py-3 border-b "
+        >
           <div className="flex-1">
             <p className="  p2 uppercase "> ABOUT US </p>
           </div>
@@ -107,7 +122,11 @@ export default function Navbar() {
             <Plus />
           </div>
         </Link>
-        <Link href={"#"} className=" flex py-3 border-b ">
+        <Link
+          onClick={() => setNav(false)}
+          href={"#"}
+          className=" flex py-3 border-b "
+        >
           <div className="flex-1">
             <p className="  p2 uppercase "> FINANCIAL REPORT </p>
           </div>
@@ -118,10 +137,18 @@ export default function Navbar() {
         </Link>
         {/* this is the signin section */}
         <div className=" flex flex-col space-y-6">
-          <Link href={"#"} className=" mt-10 h6 flex gap-2">
+          <Link
+            onClick={() => setNav(false)}
+            href={"#"}
+            className=" mt-10 h6 flex gap-2"
+          >
             <User className="w-5 h-5" /> Sign in
           </Link>
-          <Link href={"#"} className=" h6 flex gap-2">
+          <Link
+            onClick={() => setNav(false)}
+            href={"#"}
+            className=" h6 flex gap-2"
+          >
             <Mail className="w-5 h-5" /> Get our emails to stay in the know
           </Link>
         </div>
