@@ -60,7 +60,7 @@ export default function page() {
         </div>
       </div>
 
-      <div className="max-w-screen-xl px-3  w-full py-10 mx-auto">
+      <div id="impact" className="max-w-screen-xl px-3  w-full py-10 mx-auto">
         <h1 className=" text-center capitalize h1">Pictures from the field</h1>
         <p className=" p2 mt-2 text-center">
           The people we served are filled with some of the most tragic stories

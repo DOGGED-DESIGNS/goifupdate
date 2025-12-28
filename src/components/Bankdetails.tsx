@@ -58,12 +58,12 @@ export function Bankdetails() {
               <div className="group-hover:opacity-100  flex opacity-0 duration-300 transition-all  ease-in-out  absolute p-5 flex-col    inset-0 bg-zinc-800 z-30">
                 <div>
                   <h2 className=" mt-auto h2 text-white uppercase ">
-                    Give By Wire <br /> Transfer
+                    Give By Bank <br /> Transfer
                   </h2>
 
-                  <p className="  whitespace-normal p2 text-zinc-400 my-2">
+                  {/* <p className="  whitespace-normal p2 text-zinc-400 my-2">
                     Lorem ipsum, dolor sit amet consectetur adipisicing elit. A
-                  </p>
+                  </p> */}
 
                   <Wirealert />
 
@@ -99,9 +99,9 @@ export function Bankdetails() {
                     Give By Wire <br /> Transfer
                   </h2>
 
-                  <p className="  whitespace-normal p2 text-zinc-400 my-2">
+                  {/* <p className="  whitespace-normal p2 text-zinc-400 my-2">
                     Lorem ipsum, dolor sit amet consectetur adipisicing elit. A
-                  </p>
+                  </p> */}
 
                   <Bankalert />
 

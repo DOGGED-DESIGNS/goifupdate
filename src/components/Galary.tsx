@@ -63,7 +63,7 @@ export default function Galary() {
           </div>
         </div>
         {/* this is the load more section */}
-        <Link href={"/takeaction"} className=" mt-10 flex">
+        <Link href={"/takeaction/#impact"} className=" mt-10 flex">
           <Button
             variant={"outline"}
             className=" border-primary font-semibold  bg-transparent  mx-auto "
