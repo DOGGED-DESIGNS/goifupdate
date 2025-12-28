@@ -2,7 +2,7 @@
 import { db } from "@/app/db/connect";
 
 const headers = {
-  "Access-Control-Allow-Origin": "https://www.rahvisionministries.com/",
+  "Access-Control-Allow-Origin": "https://www.rahvisionministries.com",
   "Access-Control-Allow-Methods": "GET,OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
 };
