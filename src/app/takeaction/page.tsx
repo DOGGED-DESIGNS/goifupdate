@@ -5,8 +5,41 @@ import { Hundred, Prove } from "@/components/svgs";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
 import React from "react";
+import { useInfiniteQuery } from "@tanstack/react-query";
+import { Loader, Loader2 } from "lucide-react";
 
-export default function page() {
+export default function Page() {
+  const fetcher = async ({ pageParam = 1 }) => {
+    const res = await fetch(
+      `https://www.rahvisionministries.com/api/draw?page=${pageParam}`,
+      {
+        method: "GET",
+        headers: { "Content-Type": "application/json" },
+      }
+    );
+
+    if (!res.ok) throw new Error("Failed to fetch");
+
+    return res.json(); // { items: [...], nextPage: number | undefined }
+  };
+
+  //   useEffect(() => {
+  //     fetcher();
+  //   }, []);
+
+  const {
+    data,
+    isLoading,
+    error,
+    fetchNextPage,
+    hasNextPage,
+    isFetchingNextPage,
+  } = useInfiniteQuery({
+    queryKey: ["infinit"],
+    queryFn: fetcher,
+    initialPageParam: 1,
+    getNextPageParam: (lastPage) => lastPage.nextPage,
+  });
   return (
     <MaxWrapper>
       <Involve />
@@ -30,13 +63,13 @@ export default function page() {
             </div>
 
             <h1 className=" h2 font-semibold text-center my-2 uppercase">
-              We prove it
+              We Give 100%
             </h1>
 
             <p className=" text-center mt-2">
-              We show exactly how your donations are used through transparent
-              reporting and real-world impact. Every result you see reflects
-              lives changed and communities strengthened.
+              Every donation goes directly to the cause—100% of your support is
+              used to serve lives in need. We ensure transparency, integrity,
+              and maximum impact with every gift you give.
             </p>
           </div>
         </div>
@@ -47,14 +80,14 @@ export default function page() {
             </div>
 
             <h1 className=" h2 font-semibold text-center my-2 uppercase">
-              We Give 100 percent
+              We Prove it
             </h1>
 
             <p className=" text-center mt-2">
               {" "}
-              give me a good write up on this one two linner We Give 100 percent
-              this is subheading for may foundation trying to tell them that we
-              give 100 percent of our donation money
+              We show exactly how your donations are used through transparent
+              reporting and real-world impact. Every result you see reflects
+              lives changed.
             </p>
           </div>
         </div>
@@ -68,51 +101,68 @@ export default function page() {
         </p>
 
         {/* stores and images */}
-        <div className=" mt-10 grid grid-cols-1 gap-10  md:grid-cols-3">
-          <div>
-            <div className=" rounded-lg overflow-hidden relative w-full aspect-square">
-              <Image
-                alt="image"
-                fill
-                src={"/main2.jpg"}
-                className="w-full h-full object-cover  object-top "
-              />
-            </div>
-            {/* <h2> province</h2> */}
+
+        {isLoading && (
+          <div className=" my-4  w-full flex">
+            <div className=" space-x-2 mx-auto">
+              <Loader2 className=" text-primary mx-auto animate-spin" />{" "}
+              LOADING..
+            </div>{" "}
           </div>
+        )}
+        {error && (
           <div>
-            <div className=" rounded-lg overflow-hidden relative w-full aspect-square">
-              <Image
-                alt="image"
-                fill
-                src={"/main2.jpg"}
-                className="w-full h-full object-cover  object-top "
-              />
-            </div>
-            {/* <h2> province</h2> */}
-          </div>
-          <div>
-            <div className=" rounded-lg overflow-hidden relative w-full aspect-square">
-              <Image
-                alt="image"
-                fill
-                src={"/main2.jpg"}
-                className="w-full h-full object-cover  object-top "
-              />
-            </div>
-            {/* <h2> province</h2> */}
-          </div>
-        </div>
-        <div className=" flex ">
-          <Button
-            variant={"outline"}
-            size={"lg"}
-            className=" p2 font-bold border-primary mx-auto bg-transparent my-10"
-          >
             {" "}
-            Load More
-          </Button>
+            <p className=" text-red-800 p2 uppercase text-center  ">
+              {" "}
+              Something went wrong{" "}
+            </p>{" "}
+          </div>
+        )}
+
+        <div className=" mt-10 grid grid-cols-1 gap-10  md:grid-cols-3">
+          {data?.pages.map((page) =>
+            page.items.map((item: any) => (
+              <>
+                <div>
+                  <div className=" rounded-lg overflow-hidden relative w-full aspect-square">
+                    <Image
+                      alt="image"
+                      fill
+                      src={item.url}
+                      className="w-full h-full object-cover  object-top "
+                    />
+                  </div>
+                  <h2 className=" text-center mt-2 p uppercase">
+                    {" "}
+                    {item.des}{" "}
+                  </h2>
+                </div>
+              </>
+            ))
+          )}
         </div>
+
+        {hasNextPage && (
+          <div className=" mt-10 flex ">
+            <Button
+              variant={"outline"}
+              size={"lg"}
+              className=" mx-auto border-primary text-primary p2 font-bold rounded-none"
+              onClick={() => fetchNextPage()}
+              disabled={isFetchingNextPage}
+            >
+              {isFetchingNextPage ? (
+                <>
+                  {" "}
+                  <Loader className=" text-primary animate-spin" /> Loadmore{" "}
+                </>
+              ) : (
+                "Load More"
+              )}
+            </Button>
+          </div>
+        )}
       </div>
     </MaxWrapper>
   );

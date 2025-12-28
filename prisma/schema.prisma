@@ -5,11 +5,17 @@
 // Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
 
 generator client {
-  provider = "prisma-client"
-  output   = "../src/generated/prisma"
+  provider = "prisma-client-js"
 }
 
 datasource db {
   provider = "mongodb"
   url      = env("DATABASE_URL")
+}
+
+model ben {
+  id        String   @id @default(auto()) @map("_id") @db.ObjectId
+  url       String
+  des       String
+  createdAt DateTime @default(now()) // this allows ordering by creation date
 }

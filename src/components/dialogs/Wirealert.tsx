@@ -23,7 +23,7 @@ export default function Wirealert() {
       </AlertDialogTrigger>
       <AlertDialogContent>
         <AlertDialogHeader>
-          <AlertDialogTitle>Are you absolutely sure?</AlertDialogTitle>
+          <AlertDialogTitle>Wire Transfer Details</AlertDialogTitle>
           <AlertDialogDescription>
             Wire Transfer 04129/1013390 Banks Address:111 Betts Avenue,
             Saskatoon, Saskatchewan,S7M 1L2. RBC Swift code: ROYCCAT2

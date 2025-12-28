@@ -5,7 +5,7 @@ import React from "react";
 export default function page() {
   return (
     <MaxWrapper>
-      <div className=" max-w-screen-lg mt-20 px-2 w-full  mx-auto">
+      <div className=" max-w-screen-lg mt-36 px-2 w-full  mx-auto">
         <p className=" text-center p2 text-BAccent uppercase"> ABOUT US</p>
         <h2 className=" text-center  h1 font-medium mt-4">
           {" "}
@@ -156,7 +156,7 @@ export default function page() {
           {" "}
           Meet the Community Changing Lives
         </h1>
-        <div className=" py-20 grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div className=" pt-10 pb-20 grid grid-cols-1 md:grid-cols-3 gap-10">
           <div>
             <div className=" w-full aspect-square bg-white">
               <div className=" relative w-full aspect-square rounded-full my-5">

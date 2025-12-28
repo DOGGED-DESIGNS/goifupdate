@@ -4,7 +4,7 @@ const require = createRequire(import.meta.url);
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    domains: ["utfs.io", "ospa82l1xx.ufs.sh", "lh3.googleusercontent.com"],
+    domains: ["utfs.io", "cd56rzr8ie.ufs.sh", "lh3.googleusercontent.com"],
   },
   webpack(config) {
     config.module.rules.push({

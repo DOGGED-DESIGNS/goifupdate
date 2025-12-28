@@ -23,7 +23,7 @@ export default function Bankalert() {
       </AlertDialogTrigger>
       <AlertDialogContent>
         <AlertDialogHeader>
-          <AlertDialogTitle>Are you absolutely sure?</AlertDialogTitle>
+          <AlertDialogTitle>Bank Transfer Details</AlertDialogTitle>
           <AlertDialogDescription>
             Bank Transfer Institution Number -003 Transit Number - 01429 Account
             Number -1013390

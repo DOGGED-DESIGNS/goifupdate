@@ -10,7 +10,7 @@ export default function Navbar() {
   const [toggle, setToggle] = useState(false);
   const { setPrice, price } = useContext(ContextProvider);
   return (
-    <nav className=" relative w-full z-30 md:px-6 px-2 border flex  py-4  bg-white">
+    <nav className="  fixed w-full z-30 md:px-6 px-2 border flex  py-4  bg-white">
       <div className=" items-center flex gap-2">
         {toggle ? (
           <X
@@ -65,7 +65,7 @@ export default function Navbar() {
             SIGIN{" "}
           </Button>
         </div>
-        <Link href={"#money"} className=" md:px-4">
+        <Link href={"/#money"} className=" md:px-4">
           <Button onClick={() => setPrice(40)}>
             {" "}
             GIVE <Give className="fill-current  " />{" "}

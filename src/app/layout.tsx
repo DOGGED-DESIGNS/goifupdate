@@ -4,6 +4,8 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ContextMain from "@/contexts/context";
+import Provider from "@/components/Provider";
+import { Toaster } from "sonner";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -46,9 +48,12 @@ export default function RootLayout({
     <html className="  scroll-smooth" lang="en">
       <body className={`${inter.className}  scroll-smooth overflow-x-hidden `}>
         <ContextMain>
-          <Navbar />
-          {children}
-          <Footer />
+          <Provider>
+            <Navbar />
+            {children}
+            <Footer />
+          </Provider>
+          <Toaster />
         </ContextMain>
       </body>
     </html>

@@ -61,7 +61,7 @@ export default function Testimonials() {
             animate={{ x: ["0%", "-50%"] }}
             transition={{
               ease: "linear",
-              duration: 100,
+              duration: 60,
               repeat: Infinity,
             }}
           >
