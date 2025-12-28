@@ -151,6 +151,19 @@ export default function Footer() {
           {/* <span className=" h-2 w-2 bg-slate-800 rounded-full" /> */}
         </div>
       </div>
+
+      <div className=" max-w-screen-lg mt-10 w-full mx-auto">
+        <h2 className=" text-center uppercase h2">Address </h2>
+        <p className="p2 text-center mt-3">
+          Address:** 2, 3323 Centennial Drive, Saskatoon, Saskatchewan
+        </p>
+      </div>
+      <div className=" max-w-screen-lg mt-10 w-full mx-auto">
+        <h2 className=" text-center uppercase h2">**Email & Phone** </h2>
+        <p className="p2 text-center mt-3">
+          +1639-997-8267 / +1639-999-7897 <br /> easy for inquiries.
+        </p>
+      </div>
     </div>
   );
 }

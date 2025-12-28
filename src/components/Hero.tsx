@@ -25,7 +25,7 @@ export default function Hero() {
   const { price, setPrice } = useContext(ContextProvider);
 
   return (
-    <div className=" gap-10  grid md:grid-cols-2 grid-cols-1 bg-BAccent    ">
+    <div className=" gap-10 pt-14  grid md:grid-cols-2 grid-cols-1 bg-BAccent    ">
       <div className=" px-5   mt-10">
         <div className=" mx-auto max-w-[40ch] flex flex-col">
           <h1 className=" mx-auto   text-white text-center h1 ">

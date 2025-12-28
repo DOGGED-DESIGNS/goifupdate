@@ -10,7 +10,7 @@ export default function Navbar() {
   const [toggle, setToggle] = useState(false);
   const { setPrice, price } = useContext(ContextProvider);
   return (
-    <nav className="  fixed w-full z-30 md:px-6 px-2 border flex  py-4  bg-white">
+    <nav className=" z-50  fixed w-full  md:px-6 px-2 border flex  py-4  bg-white">
       <div className=" items-center flex gap-2">
         {toggle ? (
           <X
