@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ContextMain from "@/contexts/context";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -42,11 +43,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body className={`${inter.className}  overflow-x-hidden `}>
-        <Navbar />
-        {children}
-        <Footer />
+    <html className="  scroll-smooth" lang="en">
+      <body className={`${inter.className}  scroll-smooth overflow-x-hidden `}>
+        <ContextMain>
+          <Navbar />
+          {children}
+          <Footer />
+        </ContextMain>
       </body>
     </html>
   );

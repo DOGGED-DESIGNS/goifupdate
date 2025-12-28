@@ -1,12 +1,14 @@
 "use client";
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import { Mail, MenuIcon, Plus, User, X } from "lucide-react";
 import { Button } from "./ui/button";
 import Link from "next/link";
 import { Give, Logosvg } from "./svgs";
 import { motion } from "motion/react";
+import { ContextProvider } from "@/contexts/context";
 export default function Navbar() {
   const [toggle, setToggle] = useState(false);
+  const { setPrice, price } = useContext(ContextProvider);
   return (
     <nav className=" relative w-full z-30 md:px-6 px-2 border flex  py-4  bg-white">
       <div className=" items-center flex gap-2">
@@ -63,12 +65,12 @@ export default function Navbar() {
             SIGIN{" "}
           </Button>
         </div>
-        <div className=" md:px-4">
-          <Button>
+        <Link href={"#money"} className=" md:px-4">
+          <Button onClick={() => setPrice(40)}>
             {" "}
             GIVE <Give className="fill-current  " />{" "}
           </Button>
-        </div>
+        </Link>
       </div>
 
       <motion.div

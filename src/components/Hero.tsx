@@ -14,12 +14,16 @@ import {
   InputGroupAddon,
   InputGroupInput,
 } from "@/components/ui/input-group";
+import { useContext } from "react";
+import { ContextProvider } from "@/contexts/context";
 import Image from "next/image";
 import React from "react";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 
 export default function Hero() {
+  const { price, setPrice } = useContext(ContextProvider);
+
   return (
     <div className=" gap-10  grid md:grid-cols-2 grid-cols-1 bg-BAccent    ">
       <div className=" px-5   mt-10">
@@ -34,7 +38,10 @@ export default function Hero() {
             service.
           </p>
         </div>
-        <form className="  max-w-[400px] mx-auto flex flex-col bg-white mt-10 rounded-sm ">
+        <form
+          id="money"
+          className="  max-w-[400px] mx-auto flex flex-col bg-white mt-10 rounded-sm "
+        >
           <div className=" bg-slate-100 border-b p-5">
             <p className="p2 uppercase text-center">
               {" "}
@@ -44,7 +51,12 @@ export default function Hero() {
           <div className=" pb-4 px-6">
             <div className=" my-4">
               <InputGroup className=" h-14">
-                <InputGroupInput type="number" placeholder="Amount" />
+                <InputGroupInput
+                  value={price}
+                  onChange={(e) => setPrice(Number(e.target.value))}
+                  type="number"
+                  placeholder="Amount"
+                />
                 <InputGroupAddon>
                   <DollarSign />
                 </InputGroupAddon>

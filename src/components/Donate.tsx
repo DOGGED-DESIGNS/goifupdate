@@ -1,8 +1,12 @@
+"use client";
 import Image from "next/image";
-import React from "react";
+import React, { useContext } from "react";
 import { Button } from "./ui/button";
+import { ContextProvider } from "@/contexts/context";
+import Link from "next/link";
 
 export default function Donate() {
+  const { price, setPrice } = useContext(ContextProvider);
   return (
     <div className=" max-w-screen-lg my-20 px-3 flex mx-auto flex-col  ">
       <div className="grid  items-center grid-cols-1 gap-10 md:grid-cols-2">
@@ -24,12 +28,16 @@ export default function Donate() {
             measurable, life-changing action.
           </p>
 
-          <div className=" my-10 flex flex-col">
-            <Button size={"lg"} className=" mx-auto rounded-none">
+          <Link href={"#money"} className=" my-10 flex flex-col">
+            <Button
+              onClick={() => setPrice(40)}
+              size={"lg"}
+              className=" mx-auto rounded-none"
+            >
               {" "}
               DONATE{" "}
             </Button>
-          </div>
+          </Link>
         </div>
 
         <div>

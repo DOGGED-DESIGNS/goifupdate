@@ -11,6 +11,7 @@ import {
   AlertDialogTrigger,
 } from "@/components/ui/alert-dialog";
 import { Button } from "../ui/button";
+import { Copy } from "lucide-react";
 export default function Wirealert() {
   return (
     <AlertDialog>
@@ -24,13 +25,16 @@ export default function Wirealert() {
         <AlertDialogHeader>
           <AlertDialogTitle>Are you absolutely sure?</AlertDialogTitle>
           <AlertDialogDescription>
-            This action cannot be undone. This will permanently delete your
-            account and remove your data from our servers.
+            Wire Transfer 04129/1013390 Banks Address:111 Betts Avenue,
+            Saskatoon, Saskatchewan,S7M 1L2. RBC Swift code: ROYCCAT2
           </AlertDialogDescription>
         </AlertDialogHeader>
         <AlertDialogFooter>
           <AlertDialogCancel>Cancel</AlertDialogCancel>
-          <AlertDialogAction>Continue</AlertDialogAction>
+          <AlertDialogAction>
+            {" "}
+            Copy <Copy />{" "}
+          </AlertDialogAction>
         </AlertDialogFooter>
       </AlertDialogContent>
     </AlertDialog>
